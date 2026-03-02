@@ -1,0 +1,12 @@
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Domain\bin\Debug\net10.0\TaskManagementAPI.Domain.deps.json
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Domain\bin\Debug\net10.0\TaskManagementAPI.Domain.dll
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Domain\bin\Debug\net10.0\TaskManagementAPI.Domain.pdb
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Domain\obj\Debug\net10.0\TaskManagementAPI.Domain.csproj.AssemblyReference.cache
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Domain\obj\Debug\net10.0\TaskManagementAPI.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Domain\obj\Debug\net10.0\TaskManagementAPI.Domain.AssemblyInfoInputs.cache
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Domain\obj\Debug\net10.0\TaskManagementAPI.Domain.AssemblyInfo.cs
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Domain\obj\Debug\net10.0\TaskManagementAPI.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Domain\obj\Debug\net10.0\TaskManagementAPI.Domain.dll
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Domain\obj\Debug\net10.0\refint\TaskManagementAPI.Domain.dll
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Domain\obj\Debug\net10.0\TaskManagementAPI.Domain.pdb
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Domain\obj\Debug\net10.0\ref\TaskManagementAPI.Domain.dll

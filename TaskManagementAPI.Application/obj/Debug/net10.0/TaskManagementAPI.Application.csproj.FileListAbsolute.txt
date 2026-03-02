@@ -1,0 +1,15 @@
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Application\bin\Debug\net10.0\TaskManagementAPI.Application.deps.json
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Application\bin\Debug\net10.0\TaskManagementAPI.Application.dll
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Application\bin\Debug\net10.0\TaskManagementAPI.Application.pdb
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Application\bin\Debug\net10.0\TaskManagementAPI.Domain.dll
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Application\bin\Debug\net10.0\TaskManagementAPI.Domain.pdb
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Application\obj\Debug\net10.0\TaskManagementAPI.Application.csproj.AssemblyReference.cache
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Application\obj\Debug\net10.0\TaskManagementAPI.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Application\obj\Debug\net10.0\TaskManagementAPI.Application.AssemblyInfoInputs.cache
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Application\obj\Debug\net10.0\TaskManagementAPI.Application.AssemblyInfo.cs
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Application\obj\Debug\net10.0\TaskManagementAPI.Application.csproj.CoreCompileInputs.cache
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Application\obj\Debug\net10.0\TaskMana.5659195E.Up2Date
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Application\obj\Debug\net10.0\TaskManagementAPI.Application.dll
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Application\obj\Debug\net10.0\refint\TaskManagementAPI.Application.dll
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Application\obj\Debug\net10.0\TaskManagementAPI.Application.pdb
+C:\Users\Maga\RiderProjects\TaskManagementAPI\TaskManagementAPI.Application\obj\Debug\net10.0\ref\TaskManagementAPI.Application.dll
